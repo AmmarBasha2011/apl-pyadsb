@@ -1,0 +1,20 @@
+{
+  "name": "pyadsb",
+  "package": "pyadsb",
+  "version": "1.0.0",
+  "title": "مكتبة pyadsb — مكتبة adsb للغة APL للغة APL",
+  "description": "مكتبة adsb للغة APL. كلمات عربية للغة APL تلف حزمة adsb.",
+  "entry": "pyadsb_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyadsb"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyadsb"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyadsb"
+}
